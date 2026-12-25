@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 73,
-  "last_checked_at": "2026-12-24T12:56:12+00:00",
+  "consecutive_failures": 74,
+  "last_checked_at": "2026-12-25T12:48:23+00:00",
   "last_error": "HTTP 403 fetching https://www.bain.com/careers/students-and-graduates/"
 }
