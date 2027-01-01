@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 80,
-  "last_checked_at": "2026-12-31T13:39:20+00:00",
+  "consecutive_failures": 81,
+  "last_checked_at": "2027-01-01T14:09:04+00:00",
   "last_error": "network error fetching https://www.mckinsey.com/careers/students: HTTPSConnectionPool(host='www.mckinsey.com', port=443): Read timed out. (read timeout=20)"
 }
