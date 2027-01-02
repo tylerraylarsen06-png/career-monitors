@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 81,
-  "last_checked_at": "2027-01-01T14:08:41+00:00",
+  "consecutive_failures": 82,
+  "last_checked_at": "2027-01-02T12:46:50+00:00",
   "last_error": "HTTP 403 fetching https://www.bain.com/careers/work-with-us/internships-programs/first-forward/"
 }
